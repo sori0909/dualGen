@@ -1,0 +1,2 @@
+# dualGen
+openAI_Gemini
